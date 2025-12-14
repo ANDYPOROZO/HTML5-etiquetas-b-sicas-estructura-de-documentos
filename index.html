@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Actividad Semana 3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Mi Página Web con HTML5</h1>
+    <p>Proyecto académico usando <strong>HTML5</strong> y <em>CSS</em></p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#contenido">Contenido</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="inicio">
+    <h2>Introducción</h2>
+    <p>
+        Esta página demuestra el uso de 
+        <strong>etiquetas semánticas</strong> 
+        y una estructura clara en HTML.
+    </p>
+</section>
+
+<section id="contenido">
+    <h2>Contenido Principal</h2>
+
+    <article>
+        <h3>Listas en HTML</h3>
+
+        <p>Lista ordenada:</p>
+        <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+
+        <p>Lista desordenada:</p>
+        <ul>
+            <li>Diseño web</li>
+            <li>Buenas prácticas</li>
+            <li>Accesibilidad</li>
+        </ul>
+    </article>
+
+    <article>
+        <h3>Multimedia</h3>
+
+        <img src="./assets/img/imagen1.jpg" alt="Imagen de ejemplo" width="300">
+
+        <video controls width="400">
+            <source src="./assets/video/video1.mp4" type="video/mp4">
+            Tu navegador no soporta el video.
+        </video>
+    </article>
+
+    <article>
+        <h3>Tabla de Tecnologías</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Tecnología</th>
+                    <th>Uso</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>Estructura</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Estilos</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Interactividad</td>
+                </tr>
+            </tbody>
+        </table>
+    </article>
+
+</section>
+
+<section id="contacto">
+    <h2>Formulario de Contacto</h2>
+
+    <form>
+        <label>Nombre:</label><br>
+        <input type="text"><br><br>
+
+        <label>Correo:</label><br>
+        <input type="email"><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>
+        Aprende más en 
+        <a href="https://developer.mozilla.org/es/" target="_blank">
+            MDN Web Docs
+        </a>
+    </p>
+    <p>© 2025 - Semana 3</p>
+</footer>
+
+</body>
+</html>
